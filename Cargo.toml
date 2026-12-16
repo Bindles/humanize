@@ -1,0 +1,13 @@
+[package]
+name = "humanize"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Human-readable numbers, sizes and time deltas shaped like python-humanize."
+repository = "https://github.com/Bindles/humanize"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/humanize"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
